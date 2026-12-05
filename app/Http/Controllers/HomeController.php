@@ -19,7 +19,10 @@ class HomeController extends Controller
         $baseServices = Service::with('prices')->active()->get();
         $services = $this->buildTreatments($baseServices);
         $areas = ServiceArea::active()->get();
-        $testimonials = Testimonial::active()->get();
+        $testimonials = Testimonial::active()
+            ->get()
+            ->reject(fn (Testimonial $testimonial) => preg_match('/\bKL\b|Kuala Lumpur|KLCC|Bukit Bintang/i', $testimonial->content))
+            ->values();
         $faqs = Faq::active()->get();
 
         $seo = [
@@ -48,7 +51,7 @@ class HomeController extends Controller
         $baseServices = Service::with('prices')->active()->get();
         $services = $this->buildTreatments($baseServices);
 
-        $seoDescription = config('moly.business.name') . ' offers premium outcall massage treatments — Relaxing Massage, Standard Massage, Deep Tissue and Thai Massage — plus add-ons Cupping, Body Scrub and Hot Stone across Kuala Lumpur.';
+        $seoDescription = config('moly.business.name') . ' offers premium outcall massage treatments — Relaxing Massage, Standard Massage, Deep Tissue and Thai Massage — plus add-ons Cupping, Body Scrub and Hot Stone across Penang Island.';
 
         $seo = [
             'title' => __('messages.services.title') . ' | ' . config('moly.business.name'),
@@ -71,7 +74,7 @@ class HomeController extends Controller
 
     public function about()
     {
-        $seoDescription = config('moly.business.name') . ' provides premium outcall massage services across Kuala Lumpur. Therapist travels to your hotel, residence, apartment or preferred location — making professional relaxation more accessible.';
+        $seoDescription = config('moly.business.name') . ' provides professional outcall massage services across Penang Island. Therapist travels to your hotel, residence, apartment or preferred location.';
 
         $seo = [
             'title' => __('messages.nav.about') . ' | ' . config('moly.business.name'),
@@ -98,17 +101,17 @@ class HomeController extends Controller
 
         $seo = [
             'title' => __('messages.nav.areas') . ' | ' . config('moly.business.name'),
-            'description' => config('moly.business.name') . ' service areas in Kuala Lumpur including KLCC, Bukit Bintang, Bukit Tunku, Chowkit, Medan Tuanku, Pudu, TRX, Brickfield, Bangsar, Damansara Heights, Petaling Jaya, Ampang, Kenny Hills, Melawati, Titiwangsa, Seputeh and more.',
+            'description' => config('moly.business.name') . ' serves Georgetown, Gurney Drive, Air Itam, Bayan Lepas, Sungai Ara, Gelugor, Jelutong, Tanjung Tokong, Tanjung Bungah and Batu Ferringhi on Penang Island.',
             'robots' => 'index, follow',
             'canonical' => route('areas'),
             'og_type' => 'website',
             'og_title' => __('messages.nav.areas') . ' | ' . config('moly.business.name'),
-            'og_description' => config('moly.business.name') . ' service areas across Kuala Lumpur and selected suburbs. View full coverage on our areas page.',
+            'og_description' => config('moly.business.name') . ' home and hotel massage coverage across Penang Island. View the areas we serve.',
             'og_image' => asset('/assets/images/og-image.jpg'),
             'og_url' => route('areas'),
             'twitter_card' => 'summary_large_image',
             'twitter_title' => __('messages.nav.areas') . ' | ' . config('moly.business.name'),
-            'twitter_description' => config('moly.business.name') . ' service areas in Kuala Lumpur and greater KL.',
+            'twitter_description' => config('moly.business.name') . ' home and hotel massage service areas across Penang Island.',
             'twitter_image' => asset('/assets/images/og-image.jpg'),
         ];
 
@@ -142,17 +145,17 @@ class HomeController extends Controller
     {
         $seo = [
             'title' => __('messages.nav.contact') . ' | ' . config('moly.business.name'),
-            'description' => 'Contact ' . config('moly.business.name') . ' via WhatsApp or email for bookings and enquiries in Kuala Lumpur.',
+            'description' => 'Contact ' . config('moly.business.name') . ' via WhatsApp or email for bookings and enquiries across Penang Island.',
             'robots' => 'index, follow',
             'canonical' => route('contact'),
             'og_type' => 'website',
             'og_title' => __('messages.nav.contact') . ' | ' . config('moly.business.name'),
-            'og_description' => 'Contact ' . config('moly.business.name') . ' via WhatsApp or email for bookings and enquiries in Kuala Lumpur.',
+            'og_description' => 'Contact ' . config('moly.business.name') . ' via WhatsApp or email for bookings and enquiries across Penang Island.',
             'og_image' => asset('/assets/images/og-image.jpg'),
             'og_url' => route('contact'),
             'twitter_card' => 'summary_large_image',
             'twitter_title' => __('messages.nav.contact') . ' | ' . config('moly.business.name'),
-            'twitter_description' => 'Contact ' . config('moly.business.name') . ' via WhatsApp or email for bookings and enquiries in Kuala Lumpur.',
+            'twitter_description' => 'Contact ' . config('moly.business.name') . ' via WhatsApp or email for bookings and enquiries across Penang Island.',
             'twitter_image' => asset('/assets/images/og-image.jpg'),
         ];
 
@@ -311,12 +314,12 @@ class HomeController extends Controller
             'email' => config('moly.business.email'),
             'address' => [
                 '@type' => 'PostalAddress',
-                'addressLocality' => 'Kuala Lumpur',
+                'addressLocality' => 'Penang',
                 'addressCountry' => 'MY',
             ],
             'areaServed' => [
                 '@type' => 'City',
-                'name' => 'Kuala Lumpur, Malaysia',
+                'name' => 'Penang Island, Malaysia',
             ],
             'priceRange' => 'RM70 - RM310',
             'openingHoursSpecification' => [
@@ -358,7 +361,7 @@ class HomeController extends Controller
                     '@type' => 'LocalBusiness',
                     'name' => config('moly.business.name'),
                 ],
-                'areaServed' => 'Kuala Lumpur, Malaysia',
+                'areaServed' => 'Penang Island, Malaysia',
                 'hasOfferCatalog' => [
                     '@type' => 'OfferCatalog',
                     'name' => $service->name . ' Prices',

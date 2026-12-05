@@ -24,13 +24,13 @@
                 </p>
                 <p>
                     These Terms are governed by the laws of Malaysia and are subject to the exclusive jurisdiction
-                    of the courts of Kuala Lumpur, Malaysia.
+                    of the courts of Penang, Malaysia.
                 </p>
 
                 <h2>2. Services Provided</h2>
                 <p>
                     {{ config('moly.business.name') }} offers professional outcall wellness and massage services delivered at the
-                    customer's home, hotel, apartment, or residence within selected areas of Kuala Lumpur. Our
+                    customer's home, hotel, apartment, or residence within selected areas of Penang Island. Our
                     services include:
                 </p>
                 <ul>
@@ -55,9 +55,9 @@
 
                 <h2>4. Service Areas and Location</h2>
                 <p>
-                    Services are currently available only within selected areas of Kuala Lumpur, including KLCC,
-                    Bukit Bintang, KL Sentral, Bangsar, Mont Kiara, Sri Hartamas, Ampang, Damansara, Setapak,
-                    and Cheras. Availability in other areas must be confirmed with us prior to booking. We reserve
+                    Services are currently available only within selected areas of Penang Island, including Georgetown,
+                    Gurney Drive, Air Itam, Bayan Lepas, Sungai Ara, Gelugor, Jelutong, Tanjung Tokong, Tanjung Bungah
+                    and Batu Ferringhi. Availability in other areas must be confirmed with us prior to booking. We reserve
                     the right to decline bookings for locations outside our active service areas.
                 </p>
 

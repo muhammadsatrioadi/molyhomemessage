@@ -5,7 +5,7 @@ if (!function_exists('whatsapp_booking_url')) {
     {
         $message = sprintf(
             "Hello %s,\n\nI would like to book:\n\nMassage: %s\nDuration: %s\nPreferred date: %s\nPreferred time: %s\nLocation: %s",
-            config('moly.business.name', 'MOLLY KL HOME MASSAGE'),
+            config('moly.business.name', 'HOME MASSAGE PENANG'),
             $service,
             $duration,
             $date,
@@ -23,7 +23,7 @@ if (!function_exists('whatsapp_booking_url')) {
 if (!function_exists('whatsapp_contact_url')) {
     function whatsapp_contact_url(?string $message = null): string
     {
-        $defaultMessage = 'Hello ' . config('moly.business.name', 'MOLLY KL HOME MASSAGE') . ', I would like to make an enquiry.';
+        $defaultMessage = 'Hello ' . config('moly.business.name', 'HOME MASSAGE PENANG') . ', I would like to make an enquiry.';
         $msg = $message ?? $defaultMessage;
 
         $number = config('moly.business.whatsapp', '');

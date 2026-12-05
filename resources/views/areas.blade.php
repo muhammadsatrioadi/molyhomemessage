@@ -2,13 +2,6 @@
 
 @section('content')
 
-@php
-    $klcc = ['Kuala Lumpur', 'KLCC', 'Bukit Bintang', 'Chow Kit', 'Bukit Ceylon', 'Bukit Tunku', 'Brickfields', 'KL Sentral', 'Taman U Thant', 'Titiwangsa', 'Ampang Hilir', 'Kampung Pandan', 'Desa Pandan', 'Segambut', 'Sentul'];
-    $fringe = ['Bangsar', 'Ampang', 'Cheras', 'Sungai Besi', 'Kuchai Lama', 'Bangsar South', 'Kampung Kerinchi', 'Pantai Hillpark', 'Seputeh', 'Melawati'];
-    $greater = ['Mont Kiara', 'Sri Hartamas', 'Bukit Jalil', 'Petaling Jaya', 'Bandar Utama', 'Damansara Perdana', 'Kota Damansara', 'Bandar Sunway', 'Damansara Utama', 'Bukit Damansara', 'Taman Duta', 'Bukit Bandaraya'];
-    $areasByName = $areas->keyBy('name');
-@endphp
-
 <section class="page-hero py-5 py-lg-6 page-hero-areas position-relative">
     <div class="hero-overlay"></div>
     <div class="container position-relative">
@@ -34,59 +27,22 @@
     <div class="container">
         <div class="mb-5 mb-lg-6 reveal">
             <div class="areas-cards-grid">
-                @foreach($klcc as $name)
-                    @if(isset($areasByName[$name]))
-                        <div class="area-card">
-                            <span class="area-card-icon"><i class="bi bi-buildings"></i></span>
-                            <span class="area-card-name">{{ $areasByName[$name]->name }}</span>
-                        </div>
-                    @endif
-                @endforeach
-            </div>
-        </div>
-
-        <div class="mb-5 mb-lg-6 reveal-delay-1">
-            <div class="areas-cards-grid">
-                @foreach($fringe as $name)
-                    @if(isset($areasByName[$name]))
-                        <div class="area-card">
-                            <span class="area-card-icon"><i class="bi bi-tree"></i></span>
-                            <span class="area-card-name">{{ $areasByName[$name]->name }}</span>
-                        </div>
-                    @endif
-                @endforeach
-            </div>
-        </div>
-
-        <div class="mb-5 mb-lg-6 reveal-delay-2">
-            <div class="areas-cards-grid">
-                @foreach($greater as $name)
-                    @if(isset($areasByName[$name]))
-                        <div class="area-card">
-                            <span class="area-card-icon"><i class="bi bi-geo-fill"></i></span>
-                            <span class="area-card-name">{{ $areasByName[$name]->name }}</span>
-                        </div>
-                    @endif
+                @foreach($areas as $area)
+                    <div class="area-card">
+                        <span class="area-card-icon"><i class="bi bi-geo-alt"></i></span>
+                        <span class="area-card-name">{{ $area->name }}</span>
+                    </div>
                 @endforeach
             </div>
         </div>
 
         <div class="row g-4 g-lg-5 mt-5">
-            <div class="col-lg-6 reveal">
+            <div class="col-lg-8 mx-auto reveal">
                 <div class="info-card h-100 p-4 p-lg-5">
                     <div class="info-icon mb-4 gold-text"><i class="bi bi-buildings"></i></div>
-                    <h3 class="info-title font-display mb-3">@lang('messages.areas.cat_klcc_title')</h3>
+                    <h3 class="info-title font-display mb-3">@lang('messages.areas.coverage_title')</h3>
                     <p class="info-desc mb-0">
-                        Main service areas include Kuala Lumpur, KLCC, Bukit Bintang, Chow Kit, Bukit Ceylon, Bukit Tunku and Brickfields, serving major hotels, serviced residences and business establishments in the city centre.
-                    </p>
-                </div>
-            </div>
-            <div class="col-lg-6 reveal-delay-1">
-                <div class="info-card h-100 p-4 p-lg-5">
-                    <div class="info-icon mb-4 gold-text"><i class="bi bi-house-heart"></i></div>
-                    <h3 class="info-title font-display mb-3">@lang('messages.areas.cat_fringe_title') & @lang('messages.areas.cat_greater_title')</h3>
-                    <p class="info-desc mb-0">
-                        For residents of Bangsar, Ampang, Cheras, Sungai Besi, Kuchai Lama, Mont Kiara, Sri Hartamas, Bukit Jalil, Petaling Jaya, Bandar Utama, Damansara Perdana, Kota Damansara and Bandar Sunway — we come directly to your apartment, condo or residence.
+                        @lang('messages.areas.coverage_desc')
                     </p>
                 </div>
             </div>

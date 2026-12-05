@@ -13,8 +13,8 @@ class FaqSeeder extends Seeder
             [
                 'question' => 'Where do you provide massage services?',
                 'question_ms' => 'Di mana anda menyediakan perkhidmatan urutan?',
-                'answer' => 'We provide professional outcall massage services directly to your home, hotel, apartment, or residence across selected areas of Kuala Lumpur. Our therapists travel to your preferred location so you can enjoy relaxation in the comfort of your own space.',
-                'answer_ms' => 'Kami menyediakan perkhidmatan urutan panggilan profesional terus ke rumah, hotel, pangsapuri, atau kediaman anda di kawasan terpilih di Kuala Lumpur. Ahli terapi kami akan datang ke lokasi pilihan anda supaya anda boleh menikmati kelonggaran di ruang anda sendiri.',
+                'answer' => 'We provide professional outcall massage services directly to your home, hotel, apartment, or residence across selected areas of Penang Island. Our therapists travel to your preferred location so you can enjoy relaxation in the comfort of your own space.',
+                'answer_ms' => 'Kami menyediakan perkhidmatan urut panggilan profesional terus ke rumah, hotel, apartmen atau kediaman anda di kawasan terpilih di Pulau Pinang. Ahli terapi kami datang ke lokasi pilihan anda supaya anda boleh berehat dengan selesa.',
                 'sort_order' => 1,
             ],
             [
@@ -27,8 +27,8 @@ class FaqSeeder extends Seeder
             [
                 'question' => 'Do you provide hotel massage?',
                 'question_ms' => 'Adakah anda menyediakan urutan hotel?',
-                'answer' => 'Yes, hotel massage is one of our primary services. We regularly serve guests staying at hotels throughout the KLCC, Bukit Bintang, and KL Sentral areas. Simply provide us with your hotel name and room number when making the booking, and our therapist will arrive at your room at the scheduled time.',
-                'answer_ms' => 'Ya, urutan hotel adalah salah satu perkhidmatan utama kami. Kami kerap melayan tetamu yang menginap di hotel di kawasan KLCC, Bukit Bintang, dan KL Sentral. Hanya berikan nama hotel dan nombor bilik anda semasa membuat tempahan, dan ahli terapi kami akan tiba di bilik anda pada masa yang dijadualkan.',
+                'answer' => 'Yes, hotel massage is one of our primary services. We serve guests staying in Georgetown, Gurney Drive, Tanjung Tokong, Tanjung Bungah, Batu Ferringhi and other areas across Penang Island. Simply provide your hotel name and room number when booking.',
+                'answer_ms' => 'Ya, urutan hotel ialah salah satu perkhidmatan utama kami. Kami melayani tetamu di Georgetown, Gurney Drive, Tanjung Tokong, Tanjung Bungah, Batu Ferringhi dan kawasan lain di Pulau Pinang. Berikan nama hotel dan nombor bilik anda semasa membuat tempahan.',
                 'sort_order' => 3,
             ],
             [
@@ -48,8 +48,8 @@ class FaqSeeder extends Seeder
             [
                 'question' => 'Which areas do you cover?',
                 'question_ms' => 'Kawasan manakah yang anda liput?',
-                'answer' => 'We currently provide services in selected areas across Kuala Lumpur including KLCC, Bukit Bintang, KL Sentral, Bangsar, Mont Kiara, Sri Hartamas, Ampang, Damansara, Setapak, and Cheras. If you are located outside these areas, please contact us to confirm availability for your specific location.',
-                'answer_ms' => 'Kami kini menyediakan perkhidmatan di kawasan terpilih di seluruh Kuala Lumpur termasuk KLCC, Bukit Bintang, KL Sentral, Bangsar, Mont Kiara, Sri Hartamas, Ampang, Damansara, Setapak, dan Cheras. Jika anda berada di luar kawasan ini, sila hubungi kami untuk mengesahkan ketersediaan untuk lokasi spesifik anda.',
+                'answer' => 'Our current service areas on Penang Island include Georgetown, Gurney Drive, Air Itam, Bayan Lepas, Sungai Ara, Gelugor, Jelutong, Tanjung Tokong, Tanjung Bungah and Batu Ferringhi. Please contact us to confirm availability at your specific address.',
+                'answer_ms' => 'Kawasan perkhidmatan kami di Pulau Pinang termasuk Georgetown, Gurney Drive, Air Itam, Bayan Lepas, Sungai Ara, Gelugor, Jelutong, Tanjung Tokong, Tanjung Bungah dan Batu Ferringhi. Hubungi kami untuk mengesahkan ketersediaan di alamat anda.',
                 'sort_order' => 6,
             ],
             [

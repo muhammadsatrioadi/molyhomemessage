@@ -1,8 +1,8 @@
 {
     "name": "moly/home-massage",
     "type": "project",
-    "description": "MOLY HOME MASSAGE - Professional outcall massage service in Kuala Lumpur",
-    "keywords": ["laravel", "massage", "spa", "kuala-lumpur"],
+    "description": "HOME MASSAGE PENANG - Professional home and hotel massage service on Penang Island",
+    "keywords": ["laravel", "massage", "spa", "penang"],
     "license": "proprietary",
     "require": {
         "php": "^8.2",

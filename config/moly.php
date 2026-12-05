@@ -2,14 +2,14 @@
 
 return [
     'brand' => [
-        'primary' => 'MOLLY',
-        'secondary' => 'KL OUTCALL MASSAGE',
+        'primary' => 'HOME',
+        'secondary' => 'MASSAGE PENANG',
     ],
 
     'business' => [
-        'name' => env('APP_NAME', 'MOLLY KL OUTCALL MASSAGE'),
+        'name' => 'HOME MASSAGE PENANG',
         'tagline' => 'Premium Massage, Wherever You Are',
-        'location' => 'Kuala Lumpur, Malaysia',
+        'location' => 'Penang, Malaysia',
         'whatsapp' => env('MOLY_WHATSAPP'),
         'email' => env('MOLY_EMAIL'),
     ],
@@ -33,13 +33,13 @@ return [
     ],
 
     'site' => [
-        'description' => 'Professional outcall massage service across Kuala Lumpur. Therapist travels to your hotel, residence, apartment or preferred location. Book directly via WhatsApp.',
-        'keywords' => 'outcall massage, kuala lumpur outcall massage, hotel massage, relaxing massage, standard massage, deep tissue, thai massage, cupping, body scrub, hot stone',
+        'description' => 'Professional outcall massage service across Penang Island. Therapist travels to your hotel, residence, apartment or preferred location. Book directly via WhatsApp.',
+        'keywords' => 'Penang home massage, Penang outcall massage, hotel massage Penang, Georgetown massage, relaxing massage, standard massage, deep tissue, thai massage, cupping, body scrub, hot stone',
     ],
 
     'seo' => [
-        'default_title' => 'MOLLY KL OUTCALL MASSAGE | Outcall Massage Kuala Lumpur',
-        'default_description' => 'Professional outcall massage service across Kuala Lumpur. Therapist travels to your hotel, residence, apartment or preferred location. Book directly via WhatsApp.',
+        'default_title' => 'HOME MASSAGE PENANG | Home & Hotel Massage Penang',
+        'default_description' => 'Professional home and hotel massage service across Penang Island. Therapist travels to your hotel, residence, apartment or preferred location. Book directly via WhatsApp.',
         'robots' => 'index, follow',
         'og_type' => 'website',
         'og_image' => '/assets/images/og-image.jpg',

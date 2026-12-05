@@ -20,7 +20,7 @@
                 <p>
                     {{ config('moly.business.name') }} ("we", "us", or "our") is committed to protecting the privacy of our customers
                     and website visitors. This Privacy Policy explains how we collect, use, disclose, and safeguard
-                    your information when you visit our website or use our massage booking services in Kuala Lumpur,
+                    your information when you visit our website or use our massage booking services on Penang Island,
                     Malaysia.
                 </p>
                 <p>

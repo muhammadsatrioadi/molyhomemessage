@@ -12,13 +12,13 @@ class TestimonialSeeder extends Seeder
         $testimonials = [
             [
                 'name' => 'Sarah L.',
-                'content' => 'The Balinese massage was absolutely wonderful. The therapist arrived on time at my hotel room and the entire experience was incredibly relaxing. Will definitely book again on my next visit to KL.',
+                'content' => 'The Balinese massage was absolutely wonderful. The therapist arrived on time at my hotel room and the entire experience was incredibly relaxing. Will definitely book again.',
                 'rating' => 5,
                 'sort_order' => 1,
             ],
             [
                 'name' => 'Michael T.',
-                'content' => 'Great deep tissue massage that really helped with my shoulder tension. Booking was seamless via WhatsApp and the therapist was very professional. Highly recommend for anyone staying in KLCC area.',
+                'content' => 'Great deep tissue massage that really helped with my shoulder tension. Booking was seamless via WhatsApp and the therapist was very professional. Highly recommended.',
                 'rating' => 5,
                 'sort_order' => 2,
             ],
@@ -30,13 +30,13 @@ class TestimonialSeeder extends Seeder
             ],
             [
                 'name' => 'James W.',
-                'content' => 'The Thai massage was excellent. The stretch techniques really helped with my flexibility. Communication was clear and the pricing is transparent. Great service in Bukit Bintang.',
+                'content' => 'The Thai massage was excellent. The stretch techniques really helped with my flexibility. Communication was clear and the pricing is transparent. Great service.',
                 'rating' => 5,
                 'sort_order' => 4,
             ],
             [
                 'name' => 'Nur H.',
-                'content' => 'I have tried a few home massage services in KL and Molly KL Home Massage stands out for their punctuality and consistent quality. The body scrub followed by Balinese massage is my favourite combination.',
+                'content' => 'I have tried a few home massage services and this team stands out for their punctuality and consistent quality. The body scrub followed by Balinese massage is my favourite combination.',
                 'rating' => 5,
                 'sort_order' => 5,
             ],

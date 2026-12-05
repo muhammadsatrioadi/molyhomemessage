@@ -267,13 +267,6 @@
     </div>
 </section>
 
-@php
-    $klcc = ['Kuala Lumpur', 'KLCC', 'Bukit Bintang', 'Chow Kit', 'Bukit Ceylon', 'Bukit Tunku', 'Brickfields', 'KL Sentral', 'Taman U Thant', 'Titiwangsa', 'Ampang Hilir', 'Kampung Pandan', 'Desa Pandan', 'Segambut', 'Sentul'];
-    $fringe = ['Bangsar', 'Ampang', 'Cheras', 'Sungai Besi', 'Kuchai Lama', 'Bangsar South', 'Kampung Kerinchi', 'Pantai Hillpark', 'Seputeh', 'Melawati'];
-    $greater = ['Mont Kiara', 'Sri Hartamas', 'Bukit Jalil', 'Petaling Jaya', 'Bandar Utama', 'Damansara Perdana', 'Kota Damansara', 'Bandar Sunway', 'Damansara Utama', 'Bukit Damansara', 'Taman Duta', 'Bukit Bandaraya'];
-    $areasByName = $areas->keyBy('name');
-@endphp
-
 <section id="areas-section" class="moly-section py-5 py-lg-6 areas-section">
     <div class="container">
         <div class="section-header text-center mb-5 mb-lg-6 reveal">
@@ -286,32 +279,10 @@
             <p class="section-subtitle mx-auto">@lang('messages.areas.subtitle')</p>
         </div>
 
-        <div class="mb-5 mb-lg-6 reveal">
+        <div class="reveal">
             <ul class="areas-list">
-                @foreach($klcc as $name)
-                    @if(isset($areasByName[$name]))
-                        <li class="area-list-item">{{ $areasByName[$name]->name }}</li>
-                    @endif
-                @endforeach
-            </ul>
-        </div>
-
-        <div class="mb-5 mb-lg-6 reveal-delay-1">
-            <ul class="areas-list">
-                @foreach($fringe as $name)
-                    @if(isset($areasByName[$name]))
-                        <li class="area-list-item">{{ $areasByName[$name]->name }}</li>
-                    @endif
-                @endforeach
-            </ul>
-        </div>
-
-        <div class="reveal-delay-2">
-            <ul class="areas-list">
-                @foreach($greater as $name)
-                    @if(isset($areasByName[$name]))
-                        <li class="area-list-item">{{ $areasByName[$name]->name }}</li>
-                    @endif
+                @foreach($areas as $area)
+                    <li class="area-list-item">{{ $area->name }}</li>
                 @endforeach
             </ul>
         </div>

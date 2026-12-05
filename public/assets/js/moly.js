@@ -230,7 +230,7 @@
 
                 var waNumber = (window.MOLY_WHATSAPP || '').replace(/\D+/g, '');
                 var messageLines = [
-                    'Hello ' + (window.MOLY_BUSINESS_NAME || 'MOLLY KL HOME MASSAGE') + ',',
+                    'Hello ' + (window.MOLY_BUSINESS_NAME || 'HOME MASSAGE PENANG') + ',',
                     '',
                     'I would like to book:',
                     '',

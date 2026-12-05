@@ -51,7 +51,7 @@
                     professional massage directly to the spaces where you feel most at ease.
                 </p>
                 <p class="about-text mb-4">
-                    Established with a focus on Kuala Lumpur's residents, travellers, and business visitors,
+                    Established with a focus on Penang Island's residents, travellers, and business visitors,
                     our mission is to make high-quality massage therapy both convenient and accessible. Every
                     session is delivered with care, professionalism, and respect for your personal comfort.
                 </p>
