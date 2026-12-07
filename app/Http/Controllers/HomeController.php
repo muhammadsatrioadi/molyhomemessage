@@ -51,7 +51,7 @@ class HomeController extends Controller
         $baseServices = Service::with('prices')->active()->get();
         $services = $this->buildTreatments($baseServices);
 
-        $seoDescription = config('moly.business.name') . ' offers premium outcall massage treatments — Relaxing Massage, Standard Massage, Deep Tissue and Thai Massage — plus add-ons Cupping, Body Scrub and Hot Stone across Penang Island.';
+        $seoDescription = config('moly.business.name') . ' offers premium outcall massage treatments — Balinese Massage and Deep Tissue — across Penang Island, with therapists travelling to your hotel, residence or apartment.';
 
         $seo = [
             'title' => __('messages.services.title') . ' | ' . config('moly.business.name'),
@@ -207,6 +207,7 @@ class HomeController extends Controller
         $placeholderUrl = versioned_asset('assets/images/service-placeholder.jpg');
 
         $defaultImages = [
+            'Balinese Massage' => '/assets/images/service-balinese.jpg',
             'Relaxing Massage' => '/assets/images/service-lomi.jpg',
             'Standard Massage' => '/assets/images/service-swedish.jpg',
             'Deep Tissue'      => '/assets/images/service-deep-tissue.jpg',
