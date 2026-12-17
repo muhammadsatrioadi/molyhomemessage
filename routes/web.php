@@ -14,5 +14,6 @@ Route::middleware(['web'])->group(function () {
     Route::get('/contact', [HomeController::class, 'contact'])->name('contact');
     Route::get('/privacy-policy', [HomeController::class, 'privacy'])->name('privacy');
     Route::get('/terms-conditions', [HomeController::class, 'terms'])->name('terms');
+    Route::get('/sitemap.xml', [HomeController::class, 'sitemap'])->name('sitemap');
     Route::get('/language/{locale}', [HomeController::class, 'language'])->name('language');
 });
